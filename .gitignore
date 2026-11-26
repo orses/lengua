@@ -1,0 +1,11 @@
+# Solo se registran los archivos de esta entrega web.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/licenses.html
+!/assets/
+/assets/*
+!/assets/*.js
+!/assets/*.css
