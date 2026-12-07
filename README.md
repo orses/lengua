@@ -1,7 +1,7 @@
 # Cuaderno de lengua española
 
 Aplicación estática para estudio personal con materiales importados en el navegador.
-Esta entrega contiene exclusivamente el programa y sus licencias, versión 0.12.2.
+Esta entrega contiene exclusivamente el programa y sus licencias, versión 0.12.3.
 No incluye libros, bancos privados de ejercicios, paquetes, copias ni resultados.
 
 ## Uso
@@ -9,6 +9,8 @@ No incluye libros, bancos privados de ejercicios, paquetes, copias ni resultados
 Disponible en https://orses.github.io/lengua/.
 Admite los paquetes privados de puntuación y desplaza la vista al inicio
 al pasar al siguiente ejercicio o actividad.
+El menú principal muestra botones delimitados y destaca la sección actual;
+en tabletas organiza sus seis opciones en dos filas de tres.
 
 Los materiales propios se seleccionan en «Copias y archivos» y se procesan localmente.
 Cada navegador conserva sus datos; no hay sincronización automática entre dispositivos.
