@@ -1,14 +1,14 @@
 # Cuaderno de lengua española
 
 Aplicación estática para estudio personal con materiales importados en el navegador.
-Esta entrega contiene exclusivamente el programa y sus licencias, versión 0.11.1.
+Esta entrega contiene exclusivamente el programa y sus licencias, versión 0.12.2.
 No incluye libros, bancos privados de ejercicios, paquetes, copias ni resultados.
 
 ## Uso
 
-Publicación prevista en GitHub Pages mediante un repositorio llamado `lengua`.
-En Settings → Pages, seleccionar Deploy from a branch, rama `main`, carpeta `/ (root)`.
-La dirección será `https://TU_USUARIO.github.io/lengua/`.
+Disponible en https://orses.github.io/lengua/.
+Admite los paquetes privados de puntuación y desplaza la vista al inicio
+al pasar al siguiente ejercicio o actividad.
 
 Los materiales propios se seleccionan en «Copias y archivos» y se procesan localmente.
 Cada navegador conserva sus datos; no hay sincronización automática entre dispositivos.
